@@ -23,7 +23,7 @@ export interface MaterialLine {
 }
 
 /** sha256 of the bundled source files (sorted, newline-normalised), first 12 hex chars. */
-export const MATERIAL_HASH: string = "349b261c06f6";
+export const MATERIAL_HASH: string = "a01198a146b4";
 
 export const MATERIAL: MaterialLine[] = [
   { id: "about#1", text: "# Outside work" },
@@ -163,7 +163,7 @@ export const MATERIAL: MaterialLine[] = [
   { id: "projects#27", text: "- A team project in DTU course 02582 Computational Data Analysis in 2023, on four biosignals from E4 wearable sensors (EDA, heart rate, temperature, BVP), aligned to a common 1 Hz timeline per participant." },
   { id: "projects#28", text: "- In the wearable-sensor project I did the unsupervised analysis: PCA, then K-means and DBSCAN (silhouette up to 0.64). Neither could separate the two task roles, and the report says so." },
   { id: "projects#29", text: "- I contributed to the team's Tucker3 decomposition (26 × 3,550 × 4) in the wearable-sensor project, which kept the time dimension: there the two roles formed distinct groups and the time loadings followed the rounds of the experiment." },
-  { id: "skills#1", text: "# Skills, tools and languages" },
+  { id: "skills#1", text: "# Skills, tools and spoken languages" },
   { id: "skills#2", text: "Summary: My skills fall into four groups: AI / LLM engineering, evaluation and experimentation, backend and full-stack development, and machine-learning tooling. Each line below names a skill and where I have used it." },
   { id: "skills#3", text: "## AI / LLM engineering" },
   { id: "skills#4", text: "- Agentic LLM systems with tool calling and MCP integrations: I run a Claude-based personal agent system (2026 – present) that connects to its tools through MCP." },
@@ -198,7 +198,7 @@ export const MATERIAL: MaterialLine[] = [
   { id: "skills#33", text: "- NLP: my MSc thesis is on sentiment analysis, and the final team project of my Deep Learning course was sarcasm detection with Transformer architectures." },
   { id: "skills#34", text: "- Docker, GitHub Actions and Hydra: I used them in a DTU team project that built a reproducible ML pipeline." },
   { id: "skills#35", text: "- Git and GitHub: cv-bot is developed in the open on GitHub through issues and pull requests, and I review and merge every pull request." },
-  { id: "skills#36", text: "## Languages" },
+  { id: "skills#36", text: "## Spoken languages" },
   { id: "skills#37", text: "- I speak Danish and English at a proficient level, and Mandarin and Cantonese natively." },
   { id: "skills#38", text: "- My BSc in Computer Science at the University of Copenhagen was completed in Danish." },
   { id: "ta#1", text: "# Teaching assistant — Technical University of Denmark (DTU), 2024" },

@@ -1,4 +1,4 @@
-# Skills, tools and languages
+# Skills, tools and spoken languages
 
 Summary: My skills fall into four groups: AI / LLM engineering, evaluation and experimentation, backend and full-stack development, and machine-learning tooling. Each line below names a skill and where I have used it.
 
@@ -43,7 +43,7 @@ Summary: My skills fall into four groups: AI / LLM engineering, evaluation and e
 - Docker, GitHub Actions and Hydra: I used them in a DTU team project that built a reproducible ML pipeline.
 - Git and GitHub: cv-bot is developed in the open on GitHub through issues and pull requests, and I review and merge every pull request.
 
-## Languages
+## Spoken languages
 
 - I speak Danish and English at a proficient level, and Mandarin and Cantonese natively.
 - My BSc in Computer Science at the University of Copenhagen was completed in Danish.
