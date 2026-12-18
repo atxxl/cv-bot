@@ -47,3 +47,10 @@ Summary: My skills fall into four groups: AI / LLM engineering, evaluation and e
 
 - I speak Danish and English at a proficient level, and Mandarin and Cantonese natively.
 - My BSc in Computer Science at the University of Copenhagen was completed in Danish.
+
+## Programming languages
+
+- Programming languages: Python is my main language (thesis, teaching, evaluation tooling).
+- Programming languages I also work in: TypeScript (the cv-bot Worker, my internship at mAI) and SQL.
+- Programming languages I have used in small parts of my own projects: Swift and JavaScript.
+- Programming languages from my studies: I learned C# during my MSc, and wrote F#, C, Haskell, Erlang, Prolog and Lisp in courses during my BSc.

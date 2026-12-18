@@ -23,7 +23,7 @@ export interface MaterialLine {
 }
 
 /** sha256 of the bundled source files (sorted, newline-normalised), first 12 hex chars. */
-export const MATERIAL_HASH: string = "a01198a146b4";
+export const MATERIAL_HASH: string = "fc975029dfc3";
 
 export const MATERIAL: MaterialLine[] = [
   { id: "about#1", text: "# Outside work" },
@@ -201,6 +201,11 @@ export const MATERIAL: MaterialLine[] = [
   { id: "skills#36", text: "## Spoken languages" },
   { id: "skills#37", text: "- I speak Danish and English at a proficient level, and Mandarin and Cantonese natively." },
   { id: "skills#38", text: "- My BSc in Computer Science at the University of Copenhagen was completed in Danish." },
+  { id: "skills#39", text: "## Programming languages" },
+  { id: "skills#40", text: "- Programming languages: Python is my main language (thesis, teaching, evaluation tooling)." },
+  { id: "skills#41", text: "- Programming languages I also work in: TypeScript (the cv-bot Worker, my internship at mAI) and SQL." },
+  { id: "skills#42", text: "- Programming languages I have used in small parts of my own projects: Swift and JavaScript." },
+  { id: "skills#43", text: "- Programming languages from my studies: I learned C# during my MSc, and wrote F#, C, Haskell, Erlang, Prolog and Lisp in courses during my BSc." },
   { id: "ta#1", text: "# Teaching assistant — Technical University of Denmark (DTU), 2024" },
   { id: "ta#2", text: "Role: Teaching assistant on three MSc courses at DTU: 02456 Deep Learning, 02806 Social Data Analysis & Visualization, and 02805 Social Graphs & Interactions." },
   { id: "ta#3", text: "## What I did" },
